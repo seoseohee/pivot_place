@@ -9,5 +9,3 @@ Earlier versions, kept for reference. The final submission is in the [main folde
 | `DL_assignment03_v15.zip` | Dec 19 | v15: the first version with a single network for all robots |
 | `trial19.zip` | Dec 20 | Training pipeline code for an intermediate version |
 | `final_.zip` | Dec 20 | Package shared within the team. It holds the policy behind the 94% result in the slides |
-| `nostate_coupled.zip` | Dec 22 | Logs from a separate SmolVLA experiment on LIBERO, not part of this project |
-| `oppaim.zip` | Dec 22 | Logs from a separate SmolVLA experiment on LIBERO, not part of this project |
