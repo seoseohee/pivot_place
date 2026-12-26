@@ -10,9 +10,9 @@
 
 <br>
 
-<img src="assets/task.gif" alt="Three robot arms tipping a box up until it stands against a wall" width="900">
+<img src="assets/four_robots.gif" alt="UR5e, Franka Panda, Kinova Gen3 and SO-101 each tipping a box up until it stands, all with the same policy" width="900">
 
-<sub>The task. This clip shows an early version of our policy that handled the three large arms. The final version also handles the small SO-101.</sub>
+<sub>Our final policy in real time: the first three evaluation rounds of each robot, with none left out. The box, its weight and its friction change every round.</sub>
 
 </div>
 
